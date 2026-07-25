@@ -18,7 +18,7 @@ int main()
         cout << "4. Dividir" << endl;
         cout << "0. Salir" << endl;
         cout << "----------------------------------" << endl;
-        cout << "Selecciona una opcion: ";
+        cout << "Tienes que seleccionar una opcion: ";
         cin >> opcion;
 
         switch (opcion)
