@@ -10,7 +10,7 @@ int main()
     do
     {
         cout << "\n==================================" << endl;
-        cout << "        CALCULADORA" << endl;
+        cout << "        CALCULADORAAAAAAAAA" << endl;
         cout << "==================================" << endl;
         cout << "1. Sumar" << endl;
         cout << "2. Restar" << endl;
